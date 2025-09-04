@@ -60,8 +60,8 @@ go_oo/
 
 1. **Clone o repositório** (ou baixe os arquivos):
    ```bash
-   git clone https://github.com/SEU_USUARIO/NOME_DO_REPOSITORIO.git
-   cd NOME_DO_REPOSITORIO
+   git clone https://github.com/SEU_USUARIO/go-banco-oo.git
+   cd go-banco-oo
    ```
 
 2. **Execute o projeto**:
@@ -137,6 +137,16 @@ Este projeto é ideal para entender:
 
 Sinta-se à vontade para contribuir com melhorias, correções ou novas funcionalidades!
 
+## � ️ Tecnologias Utilizadas
+
+- **Go 1.21+**: Linguagem de programação
+- **Git**: Controle de versão
+- **Módulos Go**: Gerenciamento de dependências
+
 ## 📄 Licença
 
 Este projeto é para fins educacionais e de aprendizado.
+
+---
+
+⭐ Se este projeto foi útil para você, considere dar uma estrela no repositório!
